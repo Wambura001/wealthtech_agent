@@ -1,0 +1,25 @@
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Python Bytecode & Caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment Variables & Secrets (CRITICAL for AWS/SQL)
+.env
+*.pem
+*.key
+aws_credentials*
+
+# Power BI Temporary Lock Files
+*.pbix.tmp
+~$*.pbix
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
